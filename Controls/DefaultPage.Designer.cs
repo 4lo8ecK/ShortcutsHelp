@@ -61,7 +61,7 @@
             // page_main_panel
             // 
             page_main_panel.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            page_main_panel.BackColor = SystemColors.ControlLight;
+            page_main_panel.BackColor = Color.Transparent;
             page_main_panel.Controls.Add(flowLayoutPanel1);
             page_main_panel.Location = new Point(38, 47);
             page_main_panel.Name = "page_main_panel";
@@ -71,7 +71,7 @@
             // flowLayoutPanel1
             // 
             flowLayoutPanel1.AutoScroll = true;
-            flowLayoutPanel1.BackColor = SystemColors.Control;
+            flowLayoutPanel1.BackColor = Color.Transparent;
             flowLayoutPanel1.Dock = DockStyle.Fill;
             flowLayoutPanel1.Location = new Point(0, 0);
             flowLayoutPanel1.Name = "flowLayoutPanel1";

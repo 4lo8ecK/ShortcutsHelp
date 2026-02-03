@@ -6,11 +6,11 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
-    <ApplicationIcon>keyboard.ico</ApplicationIcon>
+    <ApplicationIcon>res\keyboard.ico</ApplicationIcon>
   </PropertyGroup>
 
   <ItemGroup>
-    <Content Include="keyboard.ico" />
+    <Content Include="res\keyboard.ico" />
   </ItemGroup>
 
 </Project>

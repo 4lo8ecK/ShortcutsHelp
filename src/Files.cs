@@ -8,7 +8,7 @@ namespace ShortcutsHelp.src
         public static string GetAppDataPath()
         {
             return Environment.GetFolderPath(
-                Environment.SpecialFolder.ApplicationData);
+                Environment.SpecialFolder.LocalApplicationData);
         }
         public static bool DirExsists(string path)
         {
@@ -22,11 +22,6 @@ namespace ShortcutsHelp.src
             }
         }
 
-
-        public static void AddToFile(string path, string data)
-        {
-            File.AppendAllText(path, data+"\n");
-        }
         public static List<string> ReadLines(string path)
         {
             List<string> lines = new List<string>();
